@@ -56,7 +56,7 @@ def _looks_like_secret(text: str) -> bool:
     A long ordinary sentence contains spaces and therefore no 20+ character
     contiguous token, so it is not flagged.  A 20+ character token gets
     flagged when it mixes character classes or is at least 32 characters.
-    Credential assignments (``password=...``) are flagged regardless.
+    Credential assignments (key=value shapes) are flagged regardless.
     """
     if _CREDENTIAL_RE.search(text):
         return True

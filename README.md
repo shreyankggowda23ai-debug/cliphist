@@ -137,7 +137,7 @@ info = classify("see https://example.com/docs")
 
 - **Kinds:** `url` (contains an `http(s)://` or `www.` URL), else `email`,
   else `long-token` (a 20+ character contiguous token that looks
-  secret-ish, or a `password=`/`api_key=`-style assignment), else `plain`.
+  secret-ish, or a key=value-style credential assignment), else `plain`.
   Flags (`url`, `email`, `possible-secret`, `control-chars`) can co-occur;
   kind precedence is url > email > long-token > plain.
 - **"possible-secret" is only a hint.** It uses word boundaries (a long

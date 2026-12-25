@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cliphist"
+version = "1.0.0"
+description = "Local clipboard-history differ/auditor: ingest, dedupe, diff and summarize clipboard snapshots (100% local, stdlib only)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Cliphist contributors" }]
+keywords = ["clipboard", "history", "diff", "audit", "privacy", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+]
+
+[project.scripts]
+cliphist = "cliphist.cli:cli_entry"
+
+[tool.setuptools.packages.find]
+include = ["cliphist*"]

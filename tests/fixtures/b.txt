@@ -1,0 +1,7 @@
+https://example.com/docs/getting-started
+
+https://example.org/news/release-1
+
+Release notes draft v1 (fake)
+
+Deploy checklist for staging (fake)

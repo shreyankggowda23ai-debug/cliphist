@@ -1,0 +1,7 @@
+https://example.com/docs/getting-started
+
+alice@example.com
+
+Release notes draft v1 (fake)
+
+FAKEDEMOSECRET0123456789abcdef
